@@ -1,16 +1,25 @@
-## Hi there 👋
+# Nikola Starivlah
 
-<!--
-**NikolaStarivlah/NikolaStarivlah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Graduate focused on:
+- Web Application Security
+- Detection Engineering
+- Active Directory Labs
+- SIEM / Wazuh
+- Blue Team Operations
 
-Here are some ideas to get you started:
+## Certifications
+- CompTIA Security+ SY0-701
+- HTB CDSA (planned)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- AD Homelab + pfSense Segmentation
+- Authentication & Session Exploitation Lab
+- Broken Access Control API Lab
+- Wazuh Detection Lab
+
+## Portfolio
+- https://nikolastarivlah.github.io/
+
+## Platforms
+- TryHackMe
+- Hack The Box## Hi there 👋
