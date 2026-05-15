@@ -3,8 +3,6 @@
 Cybersecurity Graduate focused on:
 - Web Application Security
 - Detection Engineering
-- Active Directory Labs
-- SIEM / Wazuh
 - Blue Team Operations
 
 ## Certifications
@@ -13,8 +11,6 @@ Cybersecurity Graduate focused on:
 
 ## Current Projects
 - AD Homelab + pfSense Segmentation
-- Authentication & Session Exploitation Lab
-- Broken Access Control API Lab
 - Wazuh Detection Lab
 
 ## Portfolio
@@ -22,4 +18,4 @@ Cybersecurity Graduate focused on:
 
 ## Platforms
 - TryHackMe
-- Hack The Box## Hi there 👋
+- Hack The Box
