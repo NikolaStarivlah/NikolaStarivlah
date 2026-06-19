@@ -2,7 +2,7 @@
 
 ## Certifications
 - CompTIA Security+ SY0-701
-- HTB CDSA (planned)
+- SC-300, AZ-500 (planned)
 
 ## Current Projects
 - Home SOC Lab
