@@ -7,6 +7,6 @@
 ## Current Projects
 - Home SOC Lab
 
-## Portfolio
+## Website
 - https://nikolastarivlah.github.io/
 
